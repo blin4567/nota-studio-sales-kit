@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>野渡創意 Nōta Studio - Sales Kit</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                container: {
+                    center: true,
+                    padding: "2rem",
+                    screens: {
+                        "2xl": "1400px",
+                    },
+                },
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans TC"', 'sans-serif'],
+                        mono: ['"Inter"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    colors: {
+                        border: "hsl(var(--border))",
+                        input: "hsl(var(--input))",
+                        ring: "hsl(var(--ring))",
+                        background: "hsl(var(--background))",
+                        foreground: "hsl(var(--foreground))",
+                        primary: {
+                            DEFAULT: "hsl(var(--primary))",
+                            foreground: "hsl(var(--primary-foreground))",
+                        },
+                        secondary: {
+                            DEFAULT: "hsl(var(--secondary))",
+                            foreground: "hsl(var(--secondary-foreground))",
+                        },
+                        destructive: {
+                            DEFAULT: "hsl(var(--destructive))",
+                            foreground: "hsl(var(--destructive-foreground))",
+                        },
+                        muted: {
+                            DEFAULT: "hsl(var(--muted))",
+                            foreground: "hsl(var(--muted-foreground))",
+                        },
+                        accent: {
+                            DEFAULT: "hsl(var(--accent))",
+                            foreground: "hsl(var(--accent-foreground))",
+                        },
+                    },
+                    animation: {
+                        "rainbow": "rainbow 2s linear infinite",
+                        "aurora": "aurora 10s linear infinite",
+                        "spin-slow": "spin 8s linear infinite",
+                        "shimmer": "shimmer 2s linear infinite",
+                        "pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+                    },
+                    keyframes: {
+                        rainbow: {
+                            "0%": { "background-position": "0%" },
+                            "100%": { "background-position": "200%" },
+                        },
+                        aurora: {
+                            "0%": { "background-position": "0% 50%" },
+                            "100%": { "background-position": "200% 50%" },
+                        },
+                        shimmer: {
+                            "0%": { transform: "translateX(-100%)" },
+                            "100%": { transform: "translateX(100%)" }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        :root {
+            --background: 0 0% 100%;
+            --foreground: 240 10% 3.9%;
+            --card: 0 0% 100%;
+            --card-foreground: 240 10% 3.9%;
+            --popover: 0 0% 100%;
+            --popover-foreground: 240 10% 3.9%;
+            --primary: 240 5.9% 10%;
+            --primary-foreground: 0 0% 98%;
+            --secondary: 240 4.8% 95.9%;
+            --secondary-foreground: 240 5.9% 10%;
+            --muted: 240 4.8% 95.9%;
+            --muted-foreground: 240 3.8% 46.1%;
+            --accent: 240 4.8% 95.9%;
+            --accent-foreground: 240 5.9% 10%;
+            --destructive: 0 84.2% 60.2%;
+            --destructive-foreground: 0 0% 98%;
+            --border: 240 5.9% 90%;
+            --input: 240 5.9% 90%;
+            --ring: 240 5.9% 10%;
+            --radius: 0.5rem;
+            
+            /* Rainbow Colors for Magic UI effect */
+            --color-1: #007CF0;
+            --color-2: #00DFD8;
+            --color-3: #7928CA;
+            --color-4: #FF0080;
+            --color-5: #FF4D4D;
+        }
+
+        body {
+            background-color: hsl(var(--background));
+            color: hsl(var(--foreground));
+        }
+
+        /* Glassmorphism Utilities */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+        }
+        
+        .glass-card-dark {
+            background: rgba(30, 41, 59, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Scroll Reveal Animation Styles */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Staggered delays */
+        .delay-100 { transition-delay: 0.1s; }
+        .delay-150 { transition-delay: 0.15s; }
+        .delay-200 { transition-delay: 0.2s; }
+        .delay-250 { transition-delay: 0.25s; }
+        .delay-300 { transition-delay: 0.3s; }
+        .delay-350 { transition-delay: 0.35s; }
+    </style>
+</head>
+
+<body class="bg-background relative flex min-h-screen w-full flex-col overflow-x-hidden font-sans antialiased">
+    
+    <header class="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-lg">
+        <div class="container flex h-14 items-center gap-3">
+            <a class="flex items-center space-x-2" href="#">
+                <div class="relative flex h-6 w-6 items-center justify-center rounded-md bg-black text-white">
+                    <span class="font-bold text-xs">N</span>
+                </div>
+                <span class="hidden font-bold tracking-tight md:inline-block">Nōta Studio</span>
+                <span class="inline-flex items-center justify-center rounded-md border px-2 py-0.5 text-xs font-medium tracking-tight text-foreground transition-colors hover:bg-accent hover:text-accent-foreground">
+                    Sales Kit
+                </span>
+            </a>
+            <div class="flex flex-1 items-center justify-end gap-2">
+                <nav class="flex items-center gap-2">
+                    <a class="hidden sm:inline-flex h-8 items-center justify-center rounded-md bg-secondary px-4 text-sm font-medium text-secondary-foreground shadow-xs hover:bg-secondary/80 transition-all" href="mailto:notastudio0522@gmail.com">
+                        Contact Us
+                    </a>
+                    <a class="group relative inline-flex h-8 items-center justify-center gap-1.5 rounded-md border-0 bg-[linear-gradient(#121213,#121213),linear-gradient(#121213_50%,rgba(18,18,19,0.6)_80%,rgba(18,18,19,0)),linear-gradient(90deg,var(--color-1),var(--color-5),var(--color-3),var(--color-4),var(--color-2))] bg-[length:200%] px-3 text-sm font-medium text-white transition-all animate-rainbow [background-clip:padding-box,border-box,border-box] [background-origin:border-box] [border:calc(0.08*1rem)_solid_transparent] hover:scale-[1.02]" href="#pricing">
+                        Start Project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4">
+                            <path d="m9 18 6-6-6-6"></path>
+                        </svg>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1">
+
+        <section id="hero" class="relative w-full overflow-hidden md:py-24 py-16">
+            <div class="container mx-auto px-4 md:px-6 relative z-10 flex flex-col">
+                <div class="mt-10 grid grid-cols-1 md:mt-20">
+                    <div class="mb-6 flex flex-col items-start gap-6 text-left md:items-center md:text-center">
+                        <a class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium transition-all border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground h-8 gap-1.5 px-3 rounded-full" href="#services">
+                            🎉 
+                            <div class="bg-border shrink-0 mx-2 h-4 w-px"></div>
+                            Explore Our Comprehensive Sales Solutions & Services
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-1 h-4 w-4 text-muted-foreground">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg>
+                        </a>
+                        <h1 class="text-5xl leading-none font-semibold tracking-tighter text-balance sm:text-6xl md:text-7xl lg:text-7xl">
+                            野渡創意 <br class="md:hidden" />
+                            <span class="relative inline-block">
+                                <span class="animate-aurora relative bg-[length:200%_auto] bg-clip-text text-transparent" style="background-image:linear-gradient(135deg, #FF0080, #7928CA, #0070F3, #38bdf8, #FF0080); animation-duration: 10s;">
+                                    Nōta Studio
+                                </span>
+                            </span>
+                        </h1>
+                        <h2 class="text-3xl md:text-5xl font-bold tracking-tighter text-foreground/80">
+                            自媒體與品牌成長的夥伴
+                        </h2>
+                        <p class="text-muted-foreground max-w-[48rem] text-sm tracking-tight md:text-xl text-balance">
+                            結合 AI 工具、自動化流程、自媒體行銷與高質感內容外包，幫助品牌與創作者們，把行銷變成持續複利的獲客系統。
+                        </p>
+                        <div class="flex w-full flex-col justify-start gap-4 sm:w-auto sm:flex-row md:justify-center mt-4">
+                            <button class="group relative inline-flex h-10 w-full sm:w-auto items-center justify-center gap-2 whitespace-nowrap rounded-md border-0 bg-[linear-gradient(#121213,#121213),linear-gradient(#121213_50%,rgba(18,18,19,0.6)_80%,rgba(18,18,19,0)),linear-gradient(90deg,var(--color-1),var(--color-5),var(--color-3),var(--color-4),var(--color-2))] bg-[length:200%] px-6 text-sm font-medium text-white transition-all animate-rainbow [background-clip:padding-box,border-box,border-box] [background-origin:border-box] [border:calc(0.08*1rem)_solid_transparent] hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+                                下載完整 Sales Kit
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-1 size-4 transition-all duration-300 ease-out group-hover:translate-x-1">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                            </button>
+                            <a class="inline-flex h-10 w-full sm:w-auto items-center justify-center gap-2 whitespace-nowrap rounded-md border bg-background px-6 text-sm font-medium shadow-xs transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring" href="#agenda">
+                                瀏覽目錄
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-1 size-4">
+                                    <path d="m6 9 6 6 6-6"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative mx-auto flex w-full max-w-[1000px] items-center justify-center mt-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="flex flex-wrap justify-center gap-8 md:gap-12">
+                        <div class="flex items-center gap-2 text-sm font-semibold"><span class="bg-foreground/10 p-1 rounded">🤖</span> AI 自動化</div>
+                        <div class="flex items-center gap-2 text-sm font-semibold"><span class="bg-foreground/10 p-1 rounded">📈</span> 成長策略</div>
+                        <div class="flex items-center gap-2 text-sm font-semibold"><span class="bg-foreground/10 p-1 rounded">🎥</span> 內容創作</div>
+                        <div class="flex items-center gap-2 text-sm font-semibold"><span class="bg-foreground/10 p-1 rounded">⚡</span> 系統設計</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container mx-auto px-6">
+            <div class="h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
+        </div>
+
+        <section id="agenda" class="py-24 relative">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="mb-16 text-center">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 mb-6">Agenda</div>
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tighter text-foreground mb-4">
+                        完整決策地圖
+                    </h2>
+                    <p class="text-muted-foreground text-lg">針對您內部評估的完整指南</p>
+                </div>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="group relative overflow-hidden rounded-xl border bg-background p-6 transition-all hover:shadow-lg hover:border-primary/20">
+                        <div class="flex items-center gap-4">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border bg-muted font-mono text-lg font-bold text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary transition-colors">01</span>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-foreground">高層摘要 (Executive Summary)</h3>
+                                <p class="text-sm text-muted-foreground">我們是誰？核心價值與預期效益總覽。</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary"><path d="m9 18 6-6-6-6"></path></svg>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl border bg-background p-6 transition-all hover:shadow-lg hover:border-primary/20">
+                        <div class="flex items-center gap-4">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border bg-muted font-mono text-lg font-bold text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary transition-colors">02</span>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-foreground">信任建立 (Who We Are)</h3>
+                                <p class="text-sm text-muted-foreground">公司背景、團隊實力與過往合作夥伴。</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary"><path d="m9 18 6-6-6-6"></path></svg>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl border bg-background p-6 transition-all hover:shadow-lg hover:border-primary/20">
+                        <div class="flex items-center gap-4">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border bg-muted font-mono text-lg font-bold text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary transition-colors">03</span>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-foreground">能力證明 (Case Studies)</h3>
+                                <p class="text-sm text-muted-foreground">核心服務項目、獨家方法論與成功案例數據。</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary"><path d="m9 18 6-6-6-6"></path></svg>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl border bg-background p-6 transition-all hover:shadow-lg hover:border-primary/20">
+                        <div class="flex items-center gap-4">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border bg-muted font-mono text-lg font-bold text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary transition-colors">04</span>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-foreground">合作與價值 (Process & Pricing)</h3>
+                                <p class="text-sm text-muted-foreground">執行流程、交付清單、方案報價與投資回報。</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-primary"><path d="m9 18 6-6-6-6"></path></svg>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl border bg-black text-white p-6 transition-all hover:shadow-xl hover:shadow-primary/20">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="flex items-center gap-4 relative z-10">
+                            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/20 bg-white/10 font-mono text-lg font-bold text-white">05</span>
+                            <div class="flex-1">
+                                <h3 class="font-semibold text-white">結論與行動 (Next Steps)</h3>
+                                <p class="text-sm text-white/70">重點回顧、聯絡方式與啟動流程。</p>
+                            </div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 text-white transition-transform group-hover:translate-x-1"><path d="m9 18 6-6-6-6"></path></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="purpose" class="py-24 relative bg-slate-50/50">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="flex flex-col lg:flex-row gap-16 items-start">
+                    <div class="lg:w-1/3">
+                        <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80 mb-6">Purpose</div>
+                        <h2 class="text-3xl md:text-4xl font-bold tracking-tighter text-foreground mb-6 leading-tight">
+                            這不只是一份報價單，<br>而是協助您<br>
+                            <span class="animate-aurora relative bg-[length:200%_auto] bg-clip-text text-transparent" style="background-image:linear-gradient(135deg, #FF0080, #7928CA, #0070F3, #38bdf8, #FF0080); animation-duration: 10s;">內部決策的工具</span>。
+                        </h2>
+                        <p class="text-muted-foreground text-lg leading-relaxed mb-8">
+                            我們理解，引入外部合作夥伴需要經過多層評估。這份文件旨在協助您快速釐清價值，加速決策流程。
+                        </p>
+                        <div class="p-6 rounded-xl border bg-background/50 backdrop-blur-sm">
+                            <h4 class="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-4">適用場景</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold text-foreground bg-background hover:bg-accent transition-colors cursor-default">市場開發評估</span>
+                                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold text-foreground bg-background hover:bg-accent transition-colors cursor-default">內部預算提案</span>
+                                <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold text-foreground bg-background hover:bg-accent transition-colors cursor-default">行銷策略會議</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-2/3 grid grid-cols-1 gap-6">
+                        <div class="group p-8 rounded-2xl border bg-background hover:shadow-lg transition-all duration-300 hover:border-primary/20">
+                            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center mb-4 text-2xl group-hover:scale-110 transition-transform">📊</div>
+                            <h3 class="text-xl font-bold text-foreground mb-2">向主管匯報</h3>
+                            <p class="text-muted-foreground">清晰說明為什麼選擇野渡創意？我們的核心優勢與市場差異。</p>
+                        </div>
+                        <div class="group p-8 rounded-2xl border bg-background hover:shadow-lg transition-all duration-300 hover:border-primary/20">
+                            <div class="h-12 w-12 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center mb-4 text-2xl group-hover:scale-110 transition-transform">💰</div>
+                            <h3 class="text-xl font-bold text-foreground mb-2">評估效益</h3>
+                            <p class="text-muted-foreground">這筆預算能買到什麼具體的系統？預期能帶來什麼成果？</p>
+                        </div>
+                        <div class="group p-8 rounded-2xl border bg-background hover:shadow-lg transition-all duration-300 hover:border-primary/20">
+                            <div class="h-12 w-12 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-4 text-2xl group-hover:scale-110 transition-transform">⚙️</div>
+                            <h3 class="text-xl font-bold text-foreground mb-2">釐清流程</h3>
+                            <p class="text-muted-foreground">從策略擬定到落地執行，我們如何分工協作？</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto max-w-6xl py-24 px-6">
+            <div class="mx-auto max-w-5xl text-center mb-16">
+                <h4 class="text-primary text-xl font-bold tracking-tight">One-Pager</h4>
+                <h2 class="text-foreground text-4xl font-bold tracking-tight sm:text-6xl mt-4">高層摘要</h2>
+                <p class="text-muted-foreground mt-6 text-lg leading-8 text-balance">
+                    野渡創意：自媒體與品牌成長的「系統化」夥伴
+                </p>
+            </div>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+                <div class="bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-none transition-all hover:shadow-md">
+                    <div class="px-6 flex flex-col gap-4">
+                        <div class="flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-red-100 text-red-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+                            </div>
+                            <h3 class="font-bold text-xl">痛點 (Problem)</h3>
+                        </div>
+                        <ul class="space-y-3 text-muted-foreground text-sm">
+                            <li class="flex gap-2"><span class="text-red-500">•</span> 缺乏更新方向，產出不穩定</li>
+                            <li class="flex gap-2"><span class="text-red-500">•</span> 被演算法綁架，流量起伏不定</li>
+                            <li class="flex gap-2"><span class="text-red-500">•</span> 看不見獲客路徑，無法變現</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-none transition-all hover:shadow-md ring-1 ring-primary/5">
+                    <div class="px-6 flex flex-col gap-4">
+                        <div class="flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 text-blue-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5"/><path d="m9 17-5.2-4.9a2 2 0 0 1 0-2.83l8.49-8.47a2 2 0 0 1 2.83 0l8.49 8.47a2 2 0 0 1 0 2.83L15 17"/><path d="M12 12V6.5"/></svg>
+                            </div>
+                            <h3 class="font-bold text-xl">解決方案 (Solution)</h3>
+                        </div>
+                        <p class="text-sm text-muted-foreground">透過獨家系統，導入「AI + 自動化 + 內容策略」的完整工作流。</p>
+                        <div class="flex flex-wrap gap-2 mt-2">
+                            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">AI 賦能</span>
+                            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80">自動化</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-none transition-all hover:shadow-md">
+                    <div class="px-6 flex flex-col gap-4">
+                        <div class="flex items-center gap-3">
+                            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-green-100 text-green-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                            </div>
+                            <h3 class="font-bold text-xl">預期效益 (Benefit)</h3>
+                        </div>
+                        <ul class="space-y-3 text-muted-foreground text-sm">
+                            <li class="flex gap-2"><span class="text-green-500">✓</span> 從「追逐靈感」到「系統產出」</li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span> 睡覺時系統依然在運轉獲客</li>
+                            <li class="flex gap-2"><span class="text-green-500">✓</span> 資產累積，不只是做完就好</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="positioning" class="py-24 relative overflow-hidden">
+            <div class="absolute top-1/4 -right-20 w-[500px] h-[500px] bg-indigo-100/40 blur-[100px] rounded-full -z-10 animate-pulse"></div>
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">Who We Are</div>
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tighter text-foreground mb-6 leading-tight">
+                        介於「行銷公司」與「單純外包」之間的<br>
+                        <span class="animate-aurora relative bg-[length:200%_auto] bg-clip-text text-transparent" style="background-image:linear-gradient(135deg, #FF0080, #7928CA, #0070F3, #38bdf8, #FF0080); animation-duration: 10s;">成長夥伴</span>
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20 reveal-on-scroll delay-100">
+                    <div class="p-8 rounded-2xl border bg-background/50 text-muted-foreground grayscale opacity-70">
+                        <h3 class="text-lg font-bold mb-2">行銷公司</h3>
+                        <p class="text-sm">只做大預算的廣告投放，而忽視內容累積。</p>
+                    </div>
+                    <div class="p-8 rounded-2xl border bg-background/50 text-muted-foreground grayscale opacity-70">
+                        <h3 class="text-lg font-bold mb-2">自由接案者</h3>
+                        <p class="text-sm">只負責執行畫面，缺乏策略引導。</p>
+                    </div>
+                    <div class="relative group p-8 rounded-2xl border bg-background shadow-xl scale-105 z-10 overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-r from-indigo-50 to-pink-50 opacity-50"></div>
+                        <div class="absolute inset-0 border-2 border-indigo-100 rounded-2xl"></div>
+                        <div class="relative z-10">
+                            <div class="flex items-center gap-2 mb-2">
+                                <span class="flex h-6 w-6 items-center justify-center rounded-md bg-black text-white text-xs font-bold">N</span>
+                                <h3 class="text-lg font-bold text-foreground">Nōta Studio</h3>
+                            </div>
+                            <p class="text-sm text-foreground/80 font-medium">從策略端介入，陪你搭建長期運轉的內容系統。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-px bg-border w-full mb-16"></div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-on-scroll delay-200">
+                    <div class="glass-card p-6 rounded-xl hover:shadow-md transition-all">
+                        <div class="h-10 w-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center mb-4 text-xl">🎲</div>
+                        <h4 class="font-bold text-foreground mb-2">拒絕賭運氣</h4>
+                        <p class="text-sm text-muted-foreground">讓你從 0 到 1 不靠運氣，而是靠完整的系統。</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl hover:shadow-md transition-all">
+                        <div class="h-10 w-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-4 text-xl">🔗</div>
+                        <h4 class="font-bold text-foreground mb-2">全流程串聯</h4>
+                        <p class="text-sm text-muted-foreground">把策略、製作、發佈到數據收束成一條線，解決被「更新」追著跑的焦慮。</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl hover:shadow-md transition-all">
+                        <div class="h-10 w-10 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center mb-4 text-xl">⚔️</div>
+                        <h4 class="font-bold text-foreground mb-2">只賣實戰經驗</h4>
+                        <p class="text-sm text-muted-foreground">我們只把這套自己驗證過的系統，拿出來給客戶使用。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="py-24 bg-slate-50/50">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">Our Team</div>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tighter text-foreground">
+                        懂策略的內容人 ╳ 懂流量的創作者
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="group relative rounded-3xl border bg-background p-8 hover:shadow-xl transition-all duration-500 reveal-on-scroll delay-100">
+                        <div class="flex items-start gap-6 mb-8">
+                            <div class="h-20 w-20 shrink-0 rounded-full bg-slate-200 overflow-hidden relative">
+                                <div class="absolute inset-0 flex items-center justify-center text-slate-400 text-xs">Photo</div>
+                            </div>
+                            <div>
+                                <div class="inline-flex items-center rounded-full border border-indigo-100 bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold text-indigo-600 mb-2">
+                                    Strategy & System
+                                </div>
+                                <h3 class="text-2xl font-bold text-foreground">Lai</h3>
+                                <p class="text-sm text-muted-foreground mt-1">策略與系統顧問</p>
+                            </div>
+                        </div>
+                        <div class="mb-6 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <p class="text-sm font-medium text-slate-700">"將抽象的品牌理念，轉化為具體的商業路徑。"</p>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex gap-3 text-sm text-muted-foreground">
+                                <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-indigo-600 text-xs">🤖</span>
+                                <span><strong class="text-foreground">AI 系統建置：</strong>擅長整合能客製化需求的 Ai Agent 工具，搭建「不必每次從頭來過」的內容中台。</span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-muted-foreground">
+                                <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-indigo-600 text-xs">🗺️</span>
+                                <span><strong class="text-foreground">策略落地：</strong>擁有音樂與藝文產業背景，專精於將感性的品牌故事，拆解為理性的執行步驟。</span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-muted-foreground">
+                                <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-indigo-100 text-indigo-600 text-xs">📊</span>
+                                <span><strong class="text-foreground">數據思維：</strong>透過數據回顧，專注於設計能帶來「轉換」的內容漏斗。</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="group relative rounded-3xl border bg-background p-8 hover:shadow-xl transition-all duration-500 reveal-on-scroll delay-200">
+                        <div class="flex items-start gap-6 mb-8">
+                            <div class="h-20 w-20 shrink-0 rounded-full bg-slate-200 overflow-hidden relative">
+                                <div class="absolute inset-0 flex items-center justify-center text-slate-400 text-xs">Photo</div>
+                            </div>
+                            <div>
+                                <div class="inline-flex items-center rounded-full border border-pink-100 bg-pink-50 px-2.5 py-0.5 text-xs font-semibold text-pink-600 mb-2">
+                                    Visual Content Design
+                                </div>
+                                <h3 class="text-2xl font-bold text-foreground">Chris</h3>
+                                <p class="text-sm text-muted-foreground mt-1">影像內容設計師</p>
+                            </div>
+                        </div>
+                        <div class="mb-6 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <p class="text-sm font-medium text-slate-700">"將生硬的服務項目，轉譯為好入口的視覺體驗。"</p>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex gap-3 text-sm text-muted-foreground">
+                                <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-pink-100 text-pink-600 text-xs">🎬</span>
+                                <span><strong class="text-foreground">短影音實戰：</strong>熟悉 Reels、Shorts、TikTok 平台節奏，精準掌握前 3 秒留存率的關鍵。</span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-muted-foreground">
+                                <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-pink-100 text-pink-600 text-xs">⚡</span>
+                                <span><strong class="text-foreground">AI 全能製作：</strong>熟稔各類 AI 影像與腳本工具，大幅提升產出效率與質感，獨立完成分鏡到後期。</span>
+                            </li>
+                            <li class="flex gap-3 text-sm text-muted-foreground">
+                                <span class="shrink-0 flex h-6 w-6 items-center justify-center rounded-full bg-pink-100 text-pink-600 text-xs">🎨</span>
+                                <span><strong class="text-foreground">視覺轉譯：</strong>擅長把複雜的專業資訊「降維」，變成大眾看得懂、願意看、想分享的內容。</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trust" class="py-24 relative overflow-hidden">
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-[300px] bg-gradient-to-t from-slate-50 to-transparent -z-10"></div>
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">Who Trusts You</div>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tighter text-foreground">
+                        來自不同領域的實戰經驗
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="glass-card p-8 rounded-2xl hover:border-indigo-200 transition-colors reveal-on-scroll delay-100">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="h-8 w-1 bg-indigo-500 rounded-full"></div>
+                            <h3 class="text-xl font-bold">Lai｜策略夥伴</h3>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-2">合作關鍵</h4>
+                            <p class="text-sm text-foreground">以「內容製作」與「商業落地」能力，解決「實際執行」或「商業卡關」的問題。</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-4">典型客戶類型</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-start gap-3 p-3 rounded-lg bg-white/50 border border-white/60">
+                                    <span class="text-lg">🏛️</span>
+                                    <div>
+                                        <strong class="block text-sm text-foreground mb-1">文化與策展品牌</strong>
+                                        <p class="text-xs text-muted-foreground">需要將一次性活動轉化為長期資產（如：音樂祭、Live House、藝文組織）。</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3 p-3 rounded-lg bg-white/50 border border-white/60">
+                                    <span class="text-lg">💼</span>
+                                    <div>
+                                        <strong class="block text-sm text-foreground mb-1">專業服務與顧問</strong>
+                                        <p class="text-xs text-muted-foreground">需要將抽象的腦中知識，轉化為可變現的服務路徑（如：講師、知識型創作者）。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card p-8 rounded-2xl hover:border-pink-200 transition-colors reveal-on-scroll delay-200">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="h-8 w-1 bg-pink-500 rounded-full"></div>
+                            <h3 class="text-xl font-bold">Chris｜視覺夥伴</h3>
+                        </div>
+                        <div class="mb-6">
+                            <h4 class="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-2">合作關鍵</h4>
+                            <p class="text-sm text-foreground">以「視覺美感」與「流量節奏」能力，滿足需要「被看見」、「被喜歡」及「高質感的品牌形象」的需求。</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-4">典型客戶類型</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-start gap-3 p-3 rounded-lg bg-white/50 border border-white/60">
+                                    <span class="text-lg">🏪</span>
+                                    <div>
+                                        <strong class="block text-sm text-foreground mb-1">實體門市與品牌</strong>
+                                        <p class="text-xs text-muted-foreground">需要透過短影音展示細節，帶來直接詢問與客流（如：風格餐飲、髮廊、地區節日）。</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3 p-3 rounded-lg bg-white/50 border border-white/60">
+                                    <span class="text-lg">🌟</span>
+                                    <div>
+                                        <strong class="block text-sm text-foreground mb-1">個人 IP 與形象品牌</strong>
+                                        <p class="text-xs text-muted-foreground">需要透過鏡頭語言與剪輯包裝，快速建立專業感與觀眾緣（如：蹦闆、Toyz）。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-24 relative">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">What We Offer</div>
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tighter text-foreground mb-6 leading-tight">
+                        現在的你，<br>
+                        <span class="animate-aurora relative bg-[length:200%_auto] bg-clip-text text-transparent" style="background-image:linear-gradient(135deg, #FF0080, #7928CA, #0070F3, #38bdf8, #FF0080); animation-duration: 10s;">最需要解決什麼問題？</span>
+                    </h2>
+                    <p class="text-muted-foreground text-lg">無論是減輕製作壓力，還是尋求全案突破，我們都有對應的解方。</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="glass-card p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-t-4 border-t-transparent hover:border-t-blue-400 group reveal-on-scroll delay-100">
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="font-mono text-4xl font-bold text-slate-200 group-hover:text-blue-200 transition">01</span>
+                            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground">支</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">短影音剪輯</h3>
+                        <p class="text-sm text-muted-foreground leading-relaxed">
+                            你只要提供素材，我們幫你剪片、上架發佈。讓你穩定經營自媒體。
+                        </p>
+                    </div>
+                    <div class="glass-card p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-t-4 border-t-transparent hover:border-t-blue-400 group reveal-on-scroll delay-150">
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="font-mono text-4xl font-bold text-slate-200 group-hover:text-blue-200 transition">02</span>
+                            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground">月</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">社群代操</h3>
+                        <p class="text-sm text-muted-foreground leading-relaxed">
+                            我們幫你安排貼文節奏、設計互動文案與經營，讓你的帳號順利成長。
+                        </p>
+                    </div>
+                    <div class="glass-card p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-t-4 border-t-transparent hover:border-t-pink-400 group reveal-on-scroll delay-200">
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="font-mono text-4xl font-bold text-slate-200 group-hover:text-pink-200 transition">03</span>
+                            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground">次</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">品牌 IG 改造計畫</h3>
+                        <p class="text-sm text-muted-foreground leading-relaxed">
+                            以視覺統一為起點，搭配內容策略、互動設計，全面升級帳號質感與品牌影響力。
+                        </p>
+                    </div>
+                    <div class="glass-card p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-t-4 border-t-transparent hover:border-t-pink-400 group reveal-on-scroll delay-250">
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="font-mono text-4xl font-bold text-slate-200 group-hover:text-pink-200 transition">04</span>
+                            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground">季</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">短影音代操</h3>
+                        <p class="text-sm text-muted-foreground leading-relaxed">
+                            從內容定位、拍攝風格到腳本撰寫，打造專屬於你的短影音語言。
+                        </p>
+                    </div>
+                    <div class="glass-card-dark p-8 rounded-2xl hover:shadow-2xl transition-all duration-300 relative overflow-hidden group reveal-on-scroll delay-300 md:col-span-1">
+                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-indigo-500 blur-3xl opacity-20 group-hover:opacity-40 transition"></div>
+                        <div class="flex justify-between items-start mb-6 relative z-10">
+                            <span class="font-mono text-4xl font-bold text-slate-700 group-hover:text-indigo-400 transition">05</span>
+                            <span class="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-xs font-semibold text-white">全案</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">自媒體整合全系統</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            從品牌定位、內容策略到平台佈局，長期陪跑，打造有感、有系統且有效的自媒體全貌。
+                        </p>
+                    </div>
+                    <div class="glass-card-dark p-8 rounded-2xl hover:shadow-2xl transition-all duration-300 relative overflow-hidden group reveal-on-scroll delay-350 md:col-span-1">
+                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-pink-500 blur-3xl opacity-20 group-hover:opacity-40 transition"></div>
+                        <div class="flex justify-between items-start mb-6 relative z-10">
+                            <span class="font-mono text-4xl font-bold text-slate-700 group-hover:text-pink-400 transition">06</span>
+                            <span class="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-xs font-semibold text-white">高階</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">品牌商業化系統建置</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            針對不同階段的客戶需求，量身打造商業漏斗。從流量轉為收益、從感覺走向實績。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container mx-auto px-6">
+            <div class="h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
+        </div>
+
+        <section class="py-16 pb-0">
+            <div class="container mx-auto px-6 max-w-6xl text-center reveal-on-scroll">
+                <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-indigo-100 text-indigo-700 mb-6">Individual Highlights</div>
+                <h2 class="text-3xl font-bold tracking-tighter text-foreground mb-4">個人精選案例</h2>
+                <p class="text-muted-foreground">我們在「單打獨鬥」時就已經是該領域的專家</p>
+            </div>
+        </section>
+
+        <section class="py-16 relative overflow-hidden">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="case-section flex flex-col lg:flex-row gap-12 items-center mb-24">
+                    <div class="case-text lg:w-1/2 reveal-on-scroll">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="h-10 w-10 shrink-0 rounded-full bg-slate-200 overflow-hidden relative border-2 border-white shadow-sm">
+                                <div class="absolute inset-0 flex items-center justify-center text-[10px] text-slate-400">Lai</div>
+                            </div>
+                            <span class="text-sm font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full border border-indigo-100">The Strategist</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 leading-tight">透過「內容」創造<br>業界優秀流量數值</h3>
+                        <div class="space-y-6">
+                            <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                                <span class="text-xs font-bold text-muted-foreground uppercase tracking-widest block mb-1">專案／屬性</span>
+                                <p class="text-foreground font-medium">嘻哈龍虎門／自媒體品牌</p>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest block mb-3 flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                    關鍵成果 (The Win)
+                                </span>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></div><span class="text-sm text-foreground">90 日千萬流量</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></div><span class="text-sm text-foreground">固定帶狀型內容更新</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></div><span class="text-sm text-foreground">口碑與品牌兼具</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="case-images lg:w-1/2 w-full reveal-on-scroll delay-200">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-3">
+                                <span class="text-xs font-mono text-center text-muted-foreground uppercase tracking-widest">帳號頁面</span>
+                                <div class="aspect-[9/16] bg-slate-100 rounded-2xl border border-slate-200 flex items-center justify-center relative overflow-hidden shadow-sm">
+                                    <img src="images/case1-profile.png" alt="嘻哈龍虎門頁面" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <span class="text-xs font-mono text-center text-muted-foreground uppercase tracking-widest">流量成效</span>
+                                <div class="aspect-[9/16] bg-slate-100 rounded-2xl border border-slate-200 flex items-center justify-center relative overflow-hidden shadow-sm">
+                                    <img src="images/case1-stats.png" alt="嘻哈龍虎門數據" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-section flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="case-text lg:w-1/2 reveal-on-scroll">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="h-10 w-10 shrink-0 rounded-full bg-slate-200 overflow-hidden relative border-2 border-white shadow-sm">
+                                <div class="absolute inset-0 flex items-center justify-center text-[10px] text-slate-400">Lai</div>
+                            </div>
+                            <span class="text-sm font-bold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full border border-indigo-100">The Strategist</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 leading-tight">透過「企劃」創造<br>業界質感畫面</h3>
+                        <div class="space-y-6">
+                            <div class="p-4 bg-slate-50 rounded-xl border border-slate-100">
+                                <span class="text-xs font-bold text-muted-foreground uppercase tracking-widest block mb-1">專案／屬性</span>
+                                <p class="text-foreground font-medium">直接來 From Da Top／自媒體品牌</p>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest block mb-3 flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                    關鍵成果 (The Win)
+                                </span>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></div><span class="text-sm text-foreground">90 日千萬流量</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></div><span class="text-sm text-foreground">固定帶狀型內容更新</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></div><span class="text-sm text-foreground">口碑與品牌兼具</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="case-images lg:w-1/2 w-full reveal-on-scroll delay-200">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-3">
+                                <span class="text-xs font-mono text-center text-muted-foreground uppercase tracking-widest">帳號頁面</span>
+                                <div class="aspect-[9/16] bg-slate-100 rounded-2xl border border-slate-200 flex items-center justify-center relative overflow-hidden shadow-sm">
+                                    <img src="images/case2-profile.png" alt="直接來頁面" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <span class="text-xs font-mono text-center text-muted-foreground uppercase tracking-widest">流量成效</span>
+                                <div class="aspect-[9/16] bg-slate-100 rounded-2xl border border-slate-200 flex items-center justify-center relative overflow-hidden shadow-sm">
+                                    <img src="images/case2-stats.png" alt="直接來數據" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white text-slate-900 relative overflow-hidden border-t border-slate-100">
+            <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-pink-100/50 blur-[120px] rounded-full pointer-events-none"></div>
+            <div class="container mx-auto px-6 max-w-6xl relative z-10">
+                <div class="case-section flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="case-text lg:w-1/2 reveal-on-scroll">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="h-10 w-10 shrink-0 rounded-full bg-slate-200 overflow-hidden relative border-2 border-white shadow-sm">
+                                <div class="absolute inset-0 flex items-center justify-center text-[10px] text-slate-400">Chris</div>
+                            </div>
+                            <span class="text-sm font-bold text-pink-600 bg-pink-50 px-3 py-1 rounded-full border border-pink-100">The Visual Expert</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-6 leading-tight text-slate-900">
+                            透過視覺放大<br>品牌價值
+                        </h3>
+                        <div class="space-y-6">
+                            <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 shadow-sm">
+                                <span class="text-xs font-bold text-muted-foreground uppercase tracking-widest block mb-1">專案／屬性</span>
+                                <p class="text-slate-900 font-medium">吹毛求吃／電商品牌</p>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-pink-600 uppercase tracking-widest block mb-3 flex items-center gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                    吸睛成效 (The Impact)
+                                </span>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-pink-500 mt-2 shrink-0"></div>
+                                        <span class="text-sm text-slate-700">影片質感與轉換提升 200%</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="h-1.5 w-1.5 rounded-full bg-pink-500 mt-2 shrink-0"></div>
+                                        <span class="text-sm text-slate-700">每月固定創造百萬流量</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="case-images lg:w-1/2 w-full reveal-on-scroll delay-200">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="relative group aspect-[9/16] bg-slate-100 rounded-2xl border border-slate-200 overflow-hidden">
+                                <span class="absolute top-0 left-0 z-20 inline-flex items-center bg-slate-700 px-3 py-1 text-xs font-bold text-slate-300 rounded-br-lg rounded-tl-2xl">BEFORE</span>
+                                <div class="w-full h-full flex items-center justify-center relative overflow-hidden grayscale opacity-70 group-hover:opacity-100 transition-opacity duration-500">
+                                    <img src="images/case3-before.png" alt="改造前" class="absolute inset-0 h-full w-full object-cover grayscale opacity-60">
+                                </div>
+                            </div>
+                            <div class="relative group aspect-[9/16] bg-gradient-to-br from-white to-slate-50 rounded-2xl border border-pink-100 overflow-hidden shadow-lg shadow-pink-500/5">
+                                <span class="absolute top-0 left-0 z-20 inline-flex items-center bg-pink-500 px-3 py-1 text-xs font-bold text-white rounded-br-lg rounded-tl-2xl">AFTER</span>
+                                <div class="w-full h-full flex items-center justify-center relative overflow-hidden transform md:scale-105 transition-transform">
+                                    <img src="images/case3-after.png" alt="改造後" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="methodology" class="py-24 relative overflow-hidden bg-white">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="text-center mb-20 reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">Methodology</div>
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tighter text-foreground mb-4">我們是怎麼做到的？</h2>
+                    <p class="text-xl text-muted-foreground">建立可防禦、具黏性 (Sticky) 的品牌護城河</p>
+                </div>
+                <div class="flex flex-col gap-16 relative">
+                    <div class="reveal-on-scroll delay-100">
+                        <h3 class="text-center text-sm font-bold text-muted-foreground uppercase tracking-widest mb-8">核心流程 (The Process)</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="glass-card p-6 rounded-xl border-t-4 border-t-slate-300 flex flex-col items-center text-center relative group hover:-translate-y-1 transition-transform">
+                                <div class="mb-4 text-4xl">🎯</div>
+                                <h4 class="font-bold text-lg mb-2">結構化定位</h4>
+                                <p class="text-sm text-muted-foreground">先建立獨家的人設與差異化定位。</p>
+                            </div>
+                            <div class="glass-card p-6 rounded-xl border-t-4 border-t-slate-500 flex flex-col items-center text-center relative group hover:-translate-y-1 transition-transform">
+                                <div class="mb-4 text-4xl">⚙️</div>
+                                <h4 class="font-bold text-lg mb-2">打造飛輪</h4>
+                                <p class="text-sm text-muted-foreground">依據定位，建構自動運轉的內容飛輪系統。</p>
+                            </div>
+                            <div class="glass-card p-6 rounded-xl border-t-4 border-t-slate-800 flex flex-col items-center text-center relative group hover:-translate-y-1 transition-transform">
+                                <div class="mb-4 text-4xl">🚀</div>
+                                <h4 class="font-bold text-lg mb-2">資源庫執行</h4>
+                                <p class="text-sm text-muted-foreground">不靠靈感，而是透過累積的資源庫進行高效率產出。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative py-12 reveal-on-scroll delay-200 w-full">
+                        <div class="absolute inset-0 flex items-center justify-center opacity-10 pointer-events-none">
+                            <div class="w-[600px] h-[600px] border border-dashed border-slate-400 rounded-full animate-spin-slow"></div>
+                        </div>
+                        <h3 class="text-center text-sm font-bold text-muted-foreground uppercase tracking-widest mb-12">Instagram 飛輪系統</h3>
+                        <div class="flex flex-col md:flex-row justify-center items-center gap-8 relative z-10">
+                            <div class="w-48 h-48 rounded-full bg-white border border-slate-100 shadow-xl flex flex-col items-center justify-center text-center p-4 hover:scale-110 transition-transform z-10">
+                                <span class="text-2xl mb-2">📈</span>
+                                <span class="font-bold text-sm">指數型內容產製</span>
+                                <span class="text-[10px] text-muted-foreground mt-1">Exponential Content</span>
+                            </div>
+                            <div class="hidden md:block text-slate-300 text-4xl animate-pulse">⇄</div>
+                            <div class="w-56 h-56 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 text-white shadow-2xl flex flex-col items-center justify-center text-center p-6 hover:scale-105 transition-transform z-20 ring-4 ring-white">
+                                <span class="text-3xl mb-2">💎</span>
+                                <span class="font-bold">磁性品牌設計</span>
+                                <span class="text-xs opacity-80 mt-1">Magnetic Brand Design</span>
+                            </div>
+                            <div class="hidden md:block text-slate-300 text-4xl animate-pulse">⇄</div>
+                            <div class="w-48 h-48 rounded-full bg-white border border-slate-100 shadow-xl flex flex-col items-center justify-center text-center p-4 hover:scale-110 transition-transform z-10">
+                                <span class="text-2xl mb-2">💰</span>
+                                <span class="font-bold text-sm">內容 → 收入漏斗</span>
+                                <span class="text-[10px] text-muted-foreground mt-1">Revenue Funnels</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal-on-scroll delay-300">
+                        <h3 class="text-center text-sm font-bold text-muted-foreground uppercase tracking-widest mb-6">五層運作邏輯</h3>
+                        <div class="w-full bg-slate-100 rounded-full h-12 p-1 flex items-center relative overflow-hidden">
+                            <div class="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-transparent via-white/50 to-transparent animate-shimmer"></div>
+                            <div class="grid grid-cols-5 w-full text-center divide-x divide-slate-200 text-xs md:text-sm font-semibold text-slate-600 relative z-10">
+                                <div class="flex items-center justify-center hover:text-indigo-600 transition-colors">理念</div>
+                                <div class="flex items-center justify-center hover:text-indigo-600 transition-colors">架構</div>
+                                <div class="flex items-center justify-center hover:text-indigo-600 transition-colors">實踐</div>
+                                <div class="flex items-center justify-center hover:text-indigo-600 transition-colors">優化</div>
+                                <div class="flex items-center justify-center bg-indigo-600 text-white rounded-full shadow-md">預測</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="showcase" class="py-24 bg-slate-900 text-white relative">
+            <div class="absolute inset-0 bg-slate-900"></div> 
+            <div class="container mx-auto px-6 max-w-6xl relative z-10">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-emerald-900/30 text-emerald-400 border-emerald-800 mb-6">Project Showcase</div>
+                    <h2 class="text-3xl font-bold tracking-tighter text-white mb-4">野渡創意專案實戰</h2>
+                    <p class="text-slate-400">從 0 到 1 的信任建立能力</p>
+                </div>
+                <div class="case-section flex flex-col lg:flex-row gap-12 items-center mb-24 reveal-on-scroll">
+                    <div class="lg:w-1/2">
+                        <div class="inline-flex items-center gap-2 mb-4">
+                            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+                            <span class="text-sm font-bold text-emerald-400 uppercase tracking-wider">Project A</span>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-6 text-white">金融服務類型品牌</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-2">品牌定位</h4>
+                                <p class="text-slate-300 p-4 bg-white/5 rounded-xl border border-white/10 shadow-sm backdrop-blur-sm">
+                                    以「一般人也看得懂的財務觀念」為核心的內容品牌。
+                                </p>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-3">系統應用</h4>
+                                <ul class="space-y-2">
+                                    <li class="flex items-center gap-3 text-sm text-slate-300">
+                                        <svg class="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                        使用「教育型內容模組」完整敘事
+                                    </li>
+                                    <li class="flex items-center gap-3 text-sm text-slate-300">
+                                        <svg class="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                        使用「免費資源漏斗模組」引導留言與收集名單
+                                    </li>
+                                    <li class="flex items-center gap-3 text-sm text-slate-300">
+                                        <svg class="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                        使用「Notion 內容日曆與腳本模板模組」
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 w-full">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-3">
+                                <span class="text-xs font-mono text-center text-slate-500 bg-slate-800 px-2 py-1 rounded border border-slate-700 mx-auto">爆文撰寫 & CTA</span>
+                                <div class="aspect-[9/16] bg-slate-800 rounded-2xl border border-slate-700 flex items-center justify-center relative overflow-hidden shadow-md">
+                                    <img src="images/project1-post.png" alt="貼文預覽" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <span class="text-xs font-mono text-center text-slate-500 bg-slate-800 px-2 py-1 rounded border border-slate-700 mx-auto">90 天績效</span>
+                                <div class="aspect-[9/16] bg-slate-800 rounded-2xl border border-slate-700 flex items-center justify-center relative overflow-hidden shadow-md">
+                                    <img src="images/project1-stats.png" alt="成效數據" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-px bg-white/10 w-full mb-24"></div>
+                <div class="case-section flex flex-col lg:flex-row-reverse gap-12 items-center reveal-on-scroll delay-100">
+                    <div class="lg:w-1/2">
+                        <div class="inline-flex items-center gap-2 mb-4">
+                            <span class="h-2 w-2 rounded-full bg-blue-500"></span>
+                            <span class="text-sm font-bold text-blue-400 uppercase tracking-wider">Project B</span>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-6 text-white">二手手機販賣平台</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-2">品牌定位</h4>
+                                <p class="text-slate-300 p-4 bg-white/5 rounded-xl border border-white/10 shadow-sm backdrop-blur-sm">
+                                    專門幫大家「在手機這件事上少花冤枉錢」的 3C 情報帳號。
+                                </p>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-3">系統應用</h4>
+                                <ul class="space-y-4">
+                                    <li class="bg-blue-900/20 p-3 rounded-lg border border-blue-500/20">
+                                        <strong class="text-sm text-blue-400 block mb-1">知識型短影音模組</strong>
+                                        <p class="text-xs text-slate-400">對齊四大成功維度（有用、對準族群、解法清楚、有行動），讓每支片都能被收藏、轉發。</p>
+                                    </li>
+                                    <li class="bg-blue-900/20 p-3 rounded-lg border border-blue-500/20">
+                                        <strong class="text-sm text-blue-400 block mb-1">檔期企劃</strong>
+                                        <p class="text-xs text-slate-400">針對雙11、開學季、年終換機潮，形成可每年複用的活動架構。</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 w-full">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="relative group aspect-[9/16] bg-slate-800/50 rounded-2xl border border-slate-700/50 overflow-hidden">
+                                <span class="absolute top-0 left-0 z-20 inline-flex items-center bg-slate-700 px-3 py-1 text-xs font-bold text-slate-300 rounded-br-lg rounded-tl-2xl">Viral</span>
+                                <div class="w-full h-full flex items-center justify-center relative overflow-hidden group-hover:border-blue-500/30 transition-colors duration-500">
+                                    <img src="images/project2-viral.png" alt="爆紅貼文" class="absolute inset-0 h-full w-full object-cover opacity-80">
+                                </div>
+                            </div>
+                            <div class="relative group aspect-[9/16] bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl border border-blue-500/30 overflow-hidden shadow-2xl shadow-blue-500/10">
+                                <span class="absolute top-0 left-0 z-20 inline-flex items-center bg-blue-600 px-3 py-1 text-xs font-bold text-white rounded-br-lg rounded-tl-2xl">Trending</span>
+                                <div class="w-full h-full flex items-center justify-center relative overflow-hidden transform md:scale-105 transition-transform">
+                                    <img src="images/project2-trend.png" alt="趨勢貼文" class="absolute inset-0 h-full w-full object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="plan" class="py-24 relative">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">The Plan</div>
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tighter text-foreground mb-6 leading-tight">
+                        我們交付<br>
+                        能獨立運作的<span class="animate-aurora relative bg-[length:200%_auto] bg-clip-text text-transparent" style="background-image:linear-gradient(135deg, #FF0080, #7928CA, #0070F3, #38bdf8, #FF0080); animation-duration: 10s;">「自媒體經營系統」</span>
+                    </h2>
+                </div>
+                <div class="flex flex-col gap-6 max-w-4xl mx-auto">
+                    <div class="glass-card p-8 rounded-2xl hover:shadow-lg transition-all reveal-on-scroll delay-100 border-l-4 border-l-blue-400">
+                        <div class="flex flex-col md:flex-row gap-6 items-start">
+                            <div class="shrink-0 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600 text-2xl">📦</div>
+                            <div>
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">03. The Output</span>
+                                    <h3 class="text-xl font-bold text-foreground">內容資產 (外顯成果)</h3>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                                    <div class="p-3 bg-slate-50 rounded-lg text-sm border border-slate-100"><strong>✨ 高質感視覺成品</strong><br><span class="text-xs text-muted-foreground">短影音、圖文貼文</span></div>
+                                    <div class="p-3 bg-slate-50 rounded-lg text-sm border border-slate-100"><strong>📁 可編輯模版</strong><br><span class="text-xs text-muted-foreground">設計原始檔、腳本結構</span></div>
+                                    <div class="p-3 bg-slate-50 rounded-lg text-sm border border-slate-100"><strong>📊 數據洞察報告</strong><br><span class="text-xs text-muted-foreground">優化建議與成效檢視</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card-dark p-8 rounded-2xl shadow-xl transition-all reveal-on-scroll delay-200 border-l-4 border-l-indigo-400 relative overflow-hidden group">
+                        <div class="absolute -top-20 -right-20 w-64 h-64 bg-indigo-500/20 blur-3xl rounded-full pointer-events-none group-hover:bg-indigo-500/30 transition-colors"></div>
+                        <div class="flex flex-col md:flex-row gap-6 items-start relative z-10">
+                            <div class="shrink-0 flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-300 text-2xl border border-indigo-500/30">⚙️</div>
+                            <div class="w-full">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">02. The Engine</span>
+                                    <h3 class="text-xl font-bold text-white">系統資產 (運轉核心)</h3>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                                    <div class="p-3 bg-white/10 rounded-lg text-sm border border-white/10 text-slate-200"><strong>🧠 Notion 內容中台</strong><br><span class="text-xs text-slate-400">日曆、靈感庫、專案後台</span></div>
+                                    <div class="p-3 bg-white/10 rounded-lg text-sm border border-white/10 text-slate-200"><strong>📝 SOP 標準流程</strong><br><span class="text-xs text-slate-400">從發想到上架的標準化文檔</span></div>
+                                    <div class="p-3 bg-white/10 rounded-lg text-sm border border-white/10 text-slate-200"><strong>🤖 AI 協作工作流</strong><br><span class="text-xs text-slate-400">整合提示詞與工具設定</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card p-8 rounded-2xl hover:shadow-lg transition-all reveal-on-scroll delay-300 border-l-4 border-l-slate-800">
+                        <div class="flex flex-col md:flex-row gap-6 items-start">
+                            <div class="shrink-0 flex h-12 w-12 items-center justify-center rounded-xl bg-slate-100 text-slate-700 text-2xl">🗺️</div>
+                            <div>
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="text-xs font-bold text-slate-500 uppercase tracking-widest">01. The Brain</span>
+                                    <h3 class="text-xl font-bold text-foreground">策略資產 (穩固基礎)</h3>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                                    <div class="p-3 bg-slate-50 rounded-lg text-sm border border-slate-100"><strong>📖 品牌定位白皮書</strong><br><span class="text-xs text-muted-foreground">人設與差異化定位分析</span></div>
+                                    <div class="p-3 bg-slate-50 rounded-lg text-sm border border-slate-100"><strong>🧭 飛輪策略地圖</strong><br><span class="text-xs text-muted-foreground">內容飛輪規劃與變現路徑</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="py-24 bg-slate-50/50">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="text-center mb-16 reveal-on-scroll">
+                    <h2 class="text-3xl font-bold tracking-tighter text-foreground">8 到 12 週，為你搭建專屬的內容飛輪</h2>
+                    <p class="text-muted-foreground mt-2">從地基到起飛的完整路徑</p>
+                </div>
+                <div class="relative border-l-2 border-slate-200 ml-4 md:ml-12 space-y-12 reveal-on-scroll delay-100">
+                    <div class="relative pl-8 md:pl-12">
+                        <div class="absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-slate-300 bg-white"></div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1 block">Week 1-2</span>
+                        <h3 class="text-xl font-bold text-foreground mb-2">Phase 1：定位與策略對焦</h3>
+                        <p class="text-sm text-muted-foreground mb-3">核心任務：訪談診斷、競品分析、確認商業變現路徑。</p>
+                        <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            交付：品牌定位白皮書、策略藍圖
+                        </div>
+                    </div>
+                    <div class="relative pl-8 md:pl-12">
+                        <div class="absolute -left-[11px] top-0 h-6 w-6 rounded-full border-4 border-indigo-100 bg-indigo-600 animate-pulse-slow"></div>
+                        <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest mb-1 block">Week 3-4 (關鍵階段)</span>
+                        <h3 class="text-xl font-bold text-indigo-900 mb-2">Phase 2：系統建置與模組化</h3>
+                        <p class="text-sm text-indigo-800/80 mb-3 p-3 bg-indigo-50 rounded-lg border border-indigo-100">核心任務：搭建 Notion 內容中台、設定 AI 輔助工作流、設計視覺模版。</p>
+                        <div class="inline-flex items-center gap-2 text-xs font-medium text-white bg-indigo-600 px-3 py-1 rounded-full shadow-md shadow-indigo-200">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            交付：內容飛輪系統上線、SOP 流程確認
+                        </div>
+                    </div>
+                    <div class="relative pl-8 md:pl-12">
+                        <div class="absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-slate-300 bg-white"></div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1 block">Week 5-8</span>
+                        <h3 class="text-xl font-bold text-foreground mb-2">Phase 3：內容試產與優化</h3>
+                        <p class="text-sm text-muted-foreground mb-3">核心任務：依據系統產出首波內容、市場測試、收集數據反饋。</p>
+                        <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            交付：首波內容上架、初步成效檢討
+                        </div>
+                    </div>
+                    <div class="relative pl-8 md:pl-12">
+                        <div class="absolute -left-[9px] top-1 h-4 w-4 rounded-full border-2 border-slate-300 bg-white"></div>
+                        <span class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1 block">Week 9+</span>
+                        <h3 class="text-xl font-bold text-foreground mb-2">Phase 4：飛輪持續運轉</h3>
+                        <p class="text-sm text-muted-foreground mb-3">核心任務：進入穩定產出節奏、根據數據迭代優化、擴大流量開口。</p>
+                        <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            交付：月度成效報告、系統迭代建議
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 relative">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <h2 class="text-3xl font-bold tracking-tighter text-foreground mb-2">簡單五步驟，讓野渡來接手</h2>
+                    <p class="text-muted-foreground">你只需要做決策，剩下的執行細節交給我們</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-4 reveal-on-scroll delay-100">
+                    <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform">
+                        <span class="block text-4xl mb-4 font-black text-slate-200">01</span>
+                        <h4 class="font-bold text-lg mb-2">診斷</h4>
+                        <p class="text-xs text-muted-foreground">填寫諮詢表單，確認我們是適合的夥伴。</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform">
+                        <span class="block text-4xl mb-4 font-black text-slate-200">02</span>
+                        <h4 class="font-bold text-lg mb-2">佈局</h4>
+                        <p class="text-xs text-muted-foreground">先交出「策略藍圖」，確認方向對了才動工。</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform border-2 border-indigo-100 bg-indigo-50/50 relative">
+                        <div class="absolute top-2 right-2 text-yellow-400">★</div>
+                        <span class="block text-4xl mb-4 font-black text-indigo-200">03</span>
+                        <h4 class="font-bold text-lg mb-2 text-indigo-900">建置</h4>
+                        <p class="text-xs text-indigo-800/70">把系統搬進你家。建置 Notion 中台與 SOP。</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform">
+                        <span class="block text-4xl mb-4 font-black text-slate-200">04</span>
+                        <h4 class="font-bold text-lg mb-2">產製</h4>
+                        <p class="text-xs text-muted-foreground">你只需確認腳本與成品，繁瑣工作由我們搞定。</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform border-2 border-indigo-100 bg-indigo-50/50 relative">
+                        <div class="absolute top-2 right-2 text-yellow-400">★</div>
+                        <span class="block text-4xl mb-4 font-black text-indigo-200">05</span>
+                        <h4 class="font-bold text-lg mb-2 text-indigo-900">數據</h4>
+                        <p class="text-xs text-indigo-800/70">每月一份報告，告訴你哪裡做得好、如何調整。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="py-24 bg-slate-50/30">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="mb-16 text-center reveal-on-scroll">
+                    <div class="inline-flex items-center justify-center rounded-md border px-2.5 py-0.5 text-xs font-semibold transition-colors border-transparent bg-secondary text-secondary-foreground mb-6">Investment</div>
+                    <h2 class="text-4xl font-bold tracking-tighter text-foreground mb-4">自由選擇你的成長方案</h2>
+                    <p class="text-muted-foreground">從單點執行到系統建置，預算都能花在刀口上</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                    <div class="glass-card p-8 rounded-2xl reveal-on-scroll delay-100">
+                        <h3 class="text-xl font-bold mb-2">基礎執行</h3>
+                        <p class="text-sm text-muted-foreground mb-6">減輕你的製作負擔</p>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1">
+                                    <span class="font-bold">短影音剪輯</span>
+                                    <span class="text-sm font-mono">$1,000 / 支</span>
+                                </div>
+                                <p class="text-xs text-muted-foreground">純剪輯服務，由您提供素材。</p>
+                            </div>
+                            <div class="h-px bg-slate-100"></div>
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1">
+                                    <span class="font-bold">社群代操</span>
+                                    <span class="text-sm font-mono">$15k-30k / 月</span>
+                                </div>
+                                <p class="text-xs text-muted-foreground">貼文排程、文案撰寫與基礎互動。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card-dark p-8 rounded-2xl shadow-2xl relative overflow-hidden transform lg:-translate-y-4 lg:scale-105 z-10 reveal-on-scroll delay-200">
+                        <div class="absolute top-0 right-0 bg-indigo-500 text-white text-[10px] font-bold px-3 py-1 rounded-bl-lg">RECOMMENDED</div>
+                        <h3 class="text-2xl font-bold text-white mb-2">系統整合</h3>
+                        <p class="text-sm text-slate-300 mb-8">打造自動化獲客資產</p>
+                        <div class="space-y-8">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-bold text-white">自媒體整合全系統</span>
+                                </div>
+                                <div class="text-2xl font-mono text-indigo-400 mb-2">$20k - 50k <span class="text-sm text-slate-400">/ 月</span></div>
+                                <p class="text-xs text-slate-400">全案陪跑：策略定位、Notion 系統建置、內容穩定產出（季約制）。</p>
+                            </div>
+                            <div class="h-px bg-white/10"></div>
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-bold text-white">品牌商業化系統</span>
+                                </div>
+                                <div class="text-lg font-mono text-pink-400 mb-2">依專案報價</div>
+                                <p class="text-xs text-slate-400">針對高階商業需求，量身打造漏斗與變現路徑。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass-card p-8 rounded-2xl reveal-on-scroll delay-300">
+                        <h3 class="text-xl font-bold mb-2">專案升級</h3>
+                        <p class="text-sm text-muted-foreground mb-6">提升品牌質感與流量</p>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1">
+                                    <span class="font-bold">IG 改造計畫</span>
+                                    <span class="text-sm font-mono">$20k 起 / 次</span>
+                                </div>
+                                <p class="text-xs text-muted-foreground">一次性的視覺與策略大翻修。</p>
+                            </div>
+                            <div class="h-px bg-slate-100"></div>
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1">
+                                    <span class="font-bold">短影音代操</span>
+                                    <span class="text-sm font-mono">$15k-30k / 月</span>
+                                </div>
+                                <p class="text-xs text-muted-foreground">腳本企劃到製作的完整產出（季約）。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 text-center text-sm text-muted-foreground bg-slate-100 p-4 rounded-xl border border-slate-200 max-w-3xl mx-auto">
+                    <strong class="text-slate-700">彈性合作說明：</strong>您可以先從「單支剪輯或月經營」試水溫，滿意後再升級。預算有限時，可先做「IG 改造」打好底，日後再導入「全系統」。
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 relative overflow-hidden">
+            <div class="container mx-auto px-6 max-w-6xl">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2 reveal-on-scroll">
+                        <h2 class="text-3xl font-bold mb-6">創造有效成果，<br>並省下最「寶貴的時間」</h2>
+                        <ul class="space-y-6">
+                            <li>
+                                <h4 class="font-bold text-lg mb-2">1. 「單次消耗」轉向「資產累積」</h4>
+                                <p class="text-sm text-muted-foreground">傳統外包錢花完就沒了。野渡模式每一分投入都在累積你的內容中台與品牌聲量，合作暫停後系統依然歸你所有。</p>
+                            </li>
+                            <li>
+                                <h4 class="font-bold text-lg mb-2">2. 解放創始人的「高價值時間」</h4>
+                                <p class="text-sm text-muted-foreground">你的時間應該花在「談生意」與「做決策」。我們成為你的外部內容部門。</p>
+                            </li>
+                            <li>
+                                <h4 class="font-bold text-lg mb-2">3. 啟動「流量複利」的飛輪效應</h4>
+                                <p class="text-sm text-muted-foreground">內容不再是散彈打鳥。隨著時間推移，獲客成本逐漸降低，品牌黏著度成倍增長。</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="lg:w-1/2 w-full reveal-on-scroll delay-200">
+                        <div class="bg-slate-50 rounded-3xl p-8 border border-slate-200 relative">
+                            <div class="absolute -top-4 -left-4 bg-indigo-600 text-white px-4 py-2 rounded-lg font-bold shadow-lg">ROI 價值天平</div>
+                            <div class="flex items-center justify-between mt-8 relative">
+                                <div class="flex flex-col items-center">
+                                    <div class="w-24 h-24 rounded-full bg-slate-200 flex items-center justify-center text-xs text-slate-500 text-center p-2">合理的<br>月費預算</div>
+                                    <div class="w-1 h-12 bg-slate-300"></div>
+                                </div>
+                                <div class="text-slate-300 text-4xl">vs</div>
+                                <div class="flex flex-col items-center transform translate-y-8">
+                                    <div class="w-32 h-32 rounded-full bg-gradient-to-br from-indigo-500 to-pink-500 text-white flex flex-col items-center justify-center text-center p-4 shadow-xl z-10">
+                                        <div class="text-xs font-bold mb-1">巨大回報</div>
+                                        <div class="text-[10px] leading-tight opacity-90">
+                                            ✅ 運作系統<br>✅ 信任資產<br>✅ 時間價值<br>✅ 精準名單
+                                        </div>
+                                    </div>
+                                    <div class="w-1 h-8 bg-slate-300"></div>
+                                </div>
+                            </div>
+                            <div class="w-full h-2 bg-slate-300 rounded-full mt-2 transform rotate-6 origin-center"></div>
+                            <div class="w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-b-[20px] border-b-slate-400 mx-auto mt-[-10px]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-slate-900 text-white relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+            <div class="container mx-auto px-6 text-center relative z-10 reveal-on-scroll">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">內容行銷的終局，<br>是建立一個「自動化」的系統</h2>
+                <p class="text-slate-400 mb-16 text-lg">停止追逐演算法，開始累積你的護城河</p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-8 max-w-4xl mx-auto bg-white/10 p-8 rounded-3xl border border-white/20 backdrop-blur-md">
+                    <div class="flex flex-col items-center">
+                        <span class="text-4xl mb-2">🧭</span>
+                        <span class="font-bold">正確的策略</span>
+                    </div>
+                    <div class="text-2xl text-slate-500 font-black">+</div>
+                    <div class="flex flex-col items-center">
+                        <span class="text-4xl mb-2">⚙️</span>
+                        <span class="font-bold">高效的系統</span>
+                    </div>
+                    <div class="text-2xl text-slate-500 font-black">+</div>
+                    <div class="flex flex-col items-center">
+                        <span class="text-4xl mb-2">🔄</span>
+                        <span class="font-bold">穩定的產出</span>
+                    </div>
+                    <div class="text-2xl text-white font-black">=</div>
+                    <div class="flex flex-col items-center bg-indigo-600 p-4 rounded-xl shadow-lg shadow-indigo-500/50 transform scale-110">
+                        <span class="text-4xl mb-2">💎</span>
+                        <span class="font-bold">獲客資產</span>
+                        <span class="text-[10px] opacity-80">Compounding Asset</span>
+                    </div>
+                </div>
+                <div class="flex justify-center gap-12 mt-12 text-sm">
+                    <div class="text-slate-500">
+                        <span class="block text-xs uppercase tracking-widest mb-1">Before</span>
+                        焦慮、零散、靠運氣
+                    </div>
+                    <div class="text-white">
+                        <span class="block text-xs uppercase tracking-widest mb-1 text-emerald-400">After</span>
+                        從容、系統化、主動獲客
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 relative">
+            <div class="container mx-auto px-6 max-w-4xl text-center">
+                <div class="mb-12">
+                    <h2 class="text-3xl font-bold mb-2">如果還不確定您的選擇</h2>
+                    <p class="text-muted-foreground">歡迎聯繫我們進行免費資詢與診斷</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start text-left">
+                    <div class="relative pl-6 border-l-2 border-slate-200">
+                        <span class="text-4xl font-black text-slate-100 absolute -left-[0.8rem] -top-6 bg-white">01</span>
+                        <h4 class="font-bold mb-2 mt-6">填寫諮詢單</h4>
+                        <p class="text-sm text-muted-foreground">簡單告訴我們您的品牌現況與卡關點。</p>
+                        <div class="mt-4 w-24 h-24 bg-slate-100 rounded-lg border border-slate-200 flex items-center justify-center text-[10px] text-slate-400">
+                            QR CODE
+                        </div>
+                    </div>
+                    <div class="relative pl-6 border-l-2 border-slate-200">
+                        <span class="text-4xl font-black text-slate-100 absolute -left-[0.8rem] -top-6 bg-white">02</span>
+                        <h4 class="font-bold mb-2 mt-6">預約線上初談</h4>
+                        <p class="text-sm text-muted-foreground">30分鐘診斷，提供最適合的切入點建議（IG 改造或系統導入）。</p>
+                    </div>
+                    <div class="relative pl-6 border-l-2 border-slate-200">
+                        <span class="text-4xl font-black text-slate-100 absolute -left-[0.8rem] -top-6 bg-white">03</span>
+                        <h4 class="font-bold mb-2 mt-6">取得客製藍圖</h4>
+                        <p class="text-sm text-muted-foreground">獲得一份專屬於您的報價單與執行路徑圖。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-white py-24 text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-6xl md:text-8xl font-black text-slate-800 mb-8 tracking-tighter">THANKS</h1>
+            <h2 class="text-2xl md:text-3xl font-bold mb-12">簡報結束，<br><span class="text-indigo-500">現在才是對話的開始。</span></h2>
+            <div class="inline-block text-left bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/10">
+                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4 border-b border-white/10 pb-2">Contact Us</h3>
+                <div class="space-y-2">
+                    <p class="text-lg">Email: <a href="mailto:notastudio0522@gmail.com" class="hover:text-indigo-400 transition-colors">notastudio0522@gmail.com</a></p>
+                    <p class="text-lg">LINE / IG: <span class="text-slate-400">[您的 ID]</span></p>
+                    <p class="text-lg">Website: <span class="text-slate-400">[您的網址]</span></p>
+                </div>
+            </div>
+            <p class="mt-16 text-sm text-slate-500 max-w-lg mx-auto leading-relaxed">
+                野渡創意 Nōta Studio — 陪您渡過從 0 到 1 的品牌成長期，把行銷變成持續複利的獲客系統。
+            </p>
+            <p class="mt-8 text-xs text-slate-700 font-mono">© 2025 Nōta Studio</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target); // Only animate once
+                    }
+                });
+            }, observerOptions);
+
+            const elements = document.querySelectorAll('.reveal-on-scroll');
+            elements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
